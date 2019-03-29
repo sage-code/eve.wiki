@@ -1,6 +1,6 @@
 ## Eve Language
 
-EVE Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language, created for large business projects that can grow while application is running. EVE can be used as PDL = Program Design Language to create back-end services and web applications.
+EVE Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language, created for large business projects that can grow while application is running. EVE is designed for efficient back-end services and web applications.
 
 ## Quality goals
 
