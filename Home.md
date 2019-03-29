@@ -44,26 +44,27 @@ aspect;
 ```
 
 ## Syntax Highlights
-* Keywords are using lowercase letters;
-* Statements are terminated by semicolon ";"
-* End of line comments can start with "--";
-* Variable type is specified using ":" last in declaration;
-* The function result is explicit defined after symbol =>;
+* Keywords are using lowercase letters
+* Statements are terminated by semicolon `;`
+* Variable type is specified last using `:`
+* The function result is explicit defined using `=>`;
 
 ### Like Ada 
-* Like Ada EVE use "--" to prefix a single line comment. 
-* Like Ada EVE end each subprogram with same keyword;
-* Like Ada EVE use "is" to start aspect or function;
-* Like Ada EVE use ":" to declare Type of variables before using them;
-* Like Ada EVE use ":=" to assign value to new variables;
-* Like Ada EVE use an optional subscript from 0 to n or from 1 to n.
-
-### Like Pascal
-* Every statement is ending with semicolons ";"
-* EVE modules are organized in regions: first declarations then executable;
-* Many keywords are inherited from Pascal but not "procedure" that is replaced by "aspect";
+* every statement ends with ";"
+* use "--" to prefix a single line comment. 
+* end each subprogram with same keyword;
+* use "is" to start aspect or function;
+* use ":" to declare Type of variables before using them;
+* use ":=" to assign value to new variables;
+* use an optional subscript from 0 to n or from 1 to n;
+* modules are organized in regions;
 
 ### Like Ruby
+* Has good database connectivity and HTML template based tables;
+* Use "if" conditional for statements;
+* Use "$" prefix for global variables;
+
+### Like Python
 * EVE has collection literals mostly like Python: () = Tuple, [] = List {} = Hash Map;
 * EVE has similar principles like Python: It is multi-paradigm, gradual typed language.
 
