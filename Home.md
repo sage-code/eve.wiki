@@ -4,14 +4,15 @@ EVE Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation compu
 
 ## Quality goals
 
-EVE language have built-in quality attributes to be enterprise class, ready for business.
+EVE have quality goals for enterprise business class applications.
 
 | # | Goal Summary  |  Details
 |---|---------------|---------------------------------------------------------------
 | 1 | comprehensive | readable, natural, easy to learn and use
 | 2 | maintainable  | refactoring friendly, easy to debug using a simple text editor
-| 2 | versatile     | multi-paradigm, with familiar design and structures 
-| 3 | efficient     | native types, automatic memory management
+| 3 | versatile     | multi-paradigm, with familiar design and structures 
+| 4 | efficient     | automatic memory management
+| 5 | safe          | no direct memory access and no pointers
 
 EVE is designed to look familiar to developers who have learned other languages. It looks like a combination of Ada, Pascal, Python and Ruby. We have also make an effort to avoid mistakes found in other languages like PHP, C++ and Java.
 
