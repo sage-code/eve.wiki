@@ -18,7 +18,7 @@ EVE have quality goals for enterprise business class applications:
 | 4 | efficient     | automatic memory management
 | 5 | safe          | no direct memory access and no pointers
 
-EVE is designed to look familiar to developers who have learned other languages. It looks like a combination of Ada, Pascal, Python and Ruby. We have also make an effort to avoid mistakes found in other languages like PHP, C++ and Java.
+EVE is designed to look familiar to developers who have learned other languages. It looks like a combination of Ada, PL/SQL, Python and Ruby. We have also make an effort to avoid mistakes found in other languages like PHP, C++ and Java.
 
 # Program Example
 
@@ -63,7 +63,7 @@ aspect;
 * EVE modules are organized in regions: first declarations then executable;
 * Many keywords are inherited from Pascal but not "procedure" that is replaced by "aspect";
 
-### Like Python
+### Like Ruby
 * EVE has collection literals mostly like Python: () = Tuple, [] = List {} = Hash Map;
 * EVE has similar principles like Python: It is multi-paradigm, gradual typed language.
 
