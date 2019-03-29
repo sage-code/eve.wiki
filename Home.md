@@ -1,10 +1,14 @@
 ## Eve Language
 
-EVE Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language, created for large business projects that can grow while application is running. EVE is designed for efficient back-end services and web applications.
+EVE Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language. EVE is designed for efficient back-end services: 
+
+* ETL (Extract Transform Load);
+* LTE (Load Transform Export); 
+* ETA (Extract Transform Archive);
 
 ## Quality goals
 
-EVE have quality goals for enterprise business class applications.
+EVE have quality goals for enterprise business class applications:
 
 | # | Goal Summary  |  Details
 |---|---------------|---------------------------------------------------------------
