@@ -1,6 +1,6 @@
-## Eve Language
+## ΞVΞ Language
 
-EVE Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language. EVE is designed for efficient back-end services: 
+ΞVΞ Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language. EVE is designed for efficient back-end services: 
 
 * ETL (Extract Transform Load);
 * LTE (Load Transform Export); 
