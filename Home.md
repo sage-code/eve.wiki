@@ -83,5 +83,5 @@ In Java you can have one single public class in a file. This restriction is lift
 
 In Java you must use "New" keyword to define a new object. We use overloaded ":=" operator that can create an object using a constructor as a function call. EVE do not have operator "New".
 
-**Read next:** [Syntax Index]()  
+**Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
 
