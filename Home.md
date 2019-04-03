@@ -30,37 +30,36 @@ import
   from console use print;
   
 ----------------------------------------------------------
-function add(p1, p2: Integer) => (result: Integer) is
+function add(Integer: p1, p2) => Integer is
   result := p1+p2;
 function;
 
 ----------------------------------------------------------
-aspect main(param1, param2: Integer):
-  v_var :Integer; -- local variable
+method main(Integer: param1, param2) is
+  Integer: v_var; -- local variable
   print("param1:#n, param2:#n" <+ (param1,param2));
   v_var := add(param1, param2);
   print("result:",v_var);
-aspect;
+method;
 ```
 
 ## Syntax Highlights
-* Keywords are using lowercase letters
+* Keywords are using lowercase letters;
 * Statements are terminated by semicolon `;`
-* Variable type is specified last using `:`
+* Variable type is specified first follow by columns `:`
 * The function result is explicit defined using `=>`;
 
 ### Like Ada 
 * every statement ends with ";"
 * use "--" to prefix a single line comment. 
 * end each subprogram with same keyword;
-* use "is" to start aspect or function;
+* use "is" to start method or function;
 * use ":" to declare Type of variables before using them;
 * use ":=" to assign value to new variables;
-* use an optional subscript from 0 to n or from 1 to n;
+* use an subscript count from 1 to n;
 * modules are organized in regions;
 
 ### Like Ruby
-* Has good database connectivity and HTML template based tables;
 * Use "if" conditional for statements;
 * Use "$" prefix for global variables;
 
@@ -74,7 +73,6 @@ We have chosen to use as little as possible C languages. We consider C++ symbols
 The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. * is used also for pointers with two meanings. If we try to use these type of comments in expressions it may create confusion. Therefore C is space significant while EVE do not need a space separator between operators and operand.
 
 ### Not like Java
-
 Java is pure object oriented language. While EVE is a hybrid language. So EVE enable developers to think freely and decide when to declare a class and when to use a function and aspect or a simple block statement. 
 
 In Java a simple comparison between two strings using "==" is not possible. In EVE "=" is performing a value comparison while "==" is performing a shallow comparison. This give greater user control over reference comparisons.
@@ -84,4 +82,3 @@ In Java you can have one single public class in a file. This restriction is lift
 In Java you must use "New" keyword to define a new object. We use overloaded ":=" operator that can create an object using a constructor as a function call. EVE do not have operator "New".
 
 **Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
-
