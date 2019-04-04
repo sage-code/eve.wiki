@@ -80,7 +80,7 @@ The worst notation is for comments: /* ... */  Both these symbols are also mathe
 
 ### Not like Java
 * Java is pure object oriented language. While EVE is a hybrid language. So EVE enable developers to think freely and decide when to declare a class and when to use functions and methods or rogue statements. 
-* In Java a simple comparison between two strings using "==" is not possible. In EVE "=" is performing a value comparison while "==" is performing a shallow comparison. This give greater user control over reference comparisons.
+* In Java a simple comparison between two strings using "==" is not possible. In EVE "=" is performing a value comparison while "≡" is performing a shallow comparison. This give greater user control over reference comparisons.
 * In Java you can have one single public class in a file. This restriction is lifted from EVE, you can have as many public classes as you wish declared in a single larger module.
 * In Java you must use "New" keyword to define a new object. We use overloaded ":=" operator that can create an object using a constructor as a function call. EVE do not have operator "New".
 
