@@ -66,18 +66,22 @@ method;
 * EVE has collection literals mostly like Python: () = Tuple, [] = List {} = Hash Map;
 * EVE has similar principles like Python: It is multi-paradigm, gradual typed language.
 
+### Like Java
+* All basic type names and classes start with uppercase;
+* EVE has classes and is using single inheritance;
+* EVE has generics and interfaces called "features";
+* EVE is declare type first then the member name;
+* EVE is using reference types and native types;
+
 ### Not like C++ 
 We have chosen to use as little as possible C languages. We consider C++ symbols and operators inadequate. C++ has 2 or 3 meanings for some symbols depending on context. This can generate confusion when use the symbols side by side. 
 
 The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. * is used also for pointers with two meanings. If we try to use these type of comments in expressions it may create confusion. Therefore C is space significant while EVE do not need a space separator between operators and operand.
 
 ### Not like Java
-Java is pure object oriented language. While EVE is a hybrid language. So EVE enable developers to think freely and decide when to declare a class and when to use a function and aspect or a simple block statement. 
-
-In Java a simple comparison between two strings using "==" is not possible. In EVE "=" is performing a value comparison while "==" is performing a shallow comparison. This give greater user control over reference comparisons.
-
-In Java you can have one single public class in a file. This restriction is lifted from EVE, you can have as many public classes as you wish declared in a single larger module.
-
-In Java you must use "New" keyword to define a new object. We use overloaded ":=" operator that can create an object using a constructor as a function call. EVE do not have operator "New".
+* Java is pure object oriented language. While EVE is a hybrid language. So EVE enable developers to think freely and decide when to declare a class and when to use functions and methods or rogue statements. 
+* In Java a simple comparison between two strings using "==" is not possible. In EVE "=" is performing a value comparison while "==" is performing a shallow comparison. This give greater user control over reference comparisons.
+* In Java you can have one single public class in a file. This restriction is lifted from EVE, you can have as many public classes as you wish declared in a single larger module.
+* In Java you must use "New" keyword to define a new object. We use overloaded ":=" operator that can create an object using a constructor as a function call. EVE do not have operator "New".
 
 **Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
