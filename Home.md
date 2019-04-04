@@ -1,6 +1,6 @@
 ## ΞVΞ Language
 
-ΞVΞ Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language. EVE is designed for efficient back-end services: 
+ΞVΞ Stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation computer language. EVE is designed for efficient back-end services, database pipeline applications, test automation and transformation scripts like: 
 
 * ETL (Extract Transform Load);
 * LTE (Load Transform Export); 
@@ -15,10 +15,9 @@ EVE have quality goals for enterprise business class applications:
 | 1 | comprehensive | readable, natural, easy to learn and use
 | 2 | maintainable  | refactoring friendly, easy to debug using a simple text editor
 | 3 | versatile     | multi-paradigm, with familiar design and structures 
-| 4 | efficient     | automatic memory management
-| 5 | safe          | no direct memory access and no pointers
+| 4 | safe          | no direct memory access and no pointers
 
-EVE is designed to look familiar to developers who have learned other languages. It looks like a combination of Ada, PL/SQL, Python and Ruby. We have also make an effort to avoid mistakes found in other languages like PHP, C++ and Java.
+EVE is designed to look familiar to developers who have learned other languages. It looks like a combination of Ada, PL/SQL, Java, Python and Ruby. We have also make an effort to avoid mistakes found in other languages like PHP, C++ and Java.
 
 # Program Example
 
