@@ -1,6 +1,6 @@
 ## ΞVΞ Language
 
-ΞVΞ Stands for "Extract Verify Export". It is a 4ᵗʰ generation domain specific language. It is a hosted language designed for efficient back-end services, test automation, pipelines and data transformation scripts: 
+ΞVΞ stands for "Extract Verify Export". It is a 4ᵗʰ generation domain specific language. ΞVΞ is a hosted language designed for efficient back-end services, test automation, pipelines and data transformation scripts.  
 
 ## Quality goals
 
@@ -12,7 +12,7 @@ EVE is engineered for high quality enterprise business applications:
 | 2 | maintainable  | refactoring friendly, easy to debug using a simple text editor
 | 3 | versatile     | multi-paradigm, with familiar design and structures 
 
-EVE is designed to look familiar to developers who have learned other languages. It was inspired from many other languages like Fortran, Java, Python and Ruby. We have make an effort to avoid issues found in other languages like PHP and C.
+We have make an effort to avoid issues found in other languages like PHP and C++. 
 
 # Program Example
 
@@ -24,59 +24,39 @@ import
   from console use print;
   
 ----------------------------------------------------------
-function add(Integer: p1, p2) => Integer is
-  result := p1+p2;
-function;
+function add(Integer: p1, p2) => Integer
+  result := p1+p2
+over
 
 ----------------------------------------------------------
-method main(Integer: param1, param2) is
-  Integer: v_var; -- local variable
-  print("param1:#n, param2:#n" <+ (param1,param2));
-  v_var := add(param1, param2);
-  print("result:",v_var);
-method;
+method main(Integer: param1, param2)
+  Integer v_var; -- local variable
+  print("param1:#n, param2:#n" <+ (param1,param2))
+  v_var := add(param1, param2)
+  print("result:",v_var)
+over
 ```
 
 ## Syntax Highlights
 * Keywords are using lowercase letters;
-* Statements are terminated by semicolon `;`
-* Variable type is specified first follow by columns `:`
-* The function result is explicit defined using `=>`;
-
-### Like Ada 
-* every statement ends with ";"
-* use "--" to prefix a single line comment. 
-* end each subprogram with same keyword;
-* use "is" to start method or function;
+* Statements are terminated at end of line
+* Variable type is specified before identifier
+* The function result type is defined using =>;
+* Use "--" to prefix a single line comment. 
 * use ":" to declare Type of variables before using them;
-* use ":=" to assign value to new variables;
-* use an subscript count from 1 to n;
+* use ":=" to assign values to new variables;
 * modules are organized in regions;
-
-### Like Ruby
-* Use "if" conditional for statements;
-* Use "$" prefix for global variables;
-
-### Like Python
-* EVE has collection literals mostly like Python: () = Tuple, [] = List {} = Hash Map;
-* EVE has similar principles like Python: It is multi-paradigm, gradual typed language.
-
-### Like Java
 * All basic type names and classes start with uppercase;
-* EVE has classes and is using single inheritance;
-* EVE has generics and interfaces called "features";
-* EVE is declare type first then the member name;
-* EVE is using reference types and native types;
 
-### Not like C++ 
-We have chosen to use as little as possible C languages. We consider C++ symbols and operators inadequate. C++ has 2 or 3 meanings for some symbols depending on context. This can generate confusion when use the symbols side by side. 
+## Not like C++ 
+We have chosen to use as little as possible from curly bracket languages like C++ and PHP. We consider C symbols and operators inadequate. C++ has 2 or 3 meanings for some symbols depending on the context. This can generate confusion. 
 
-The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. * is used also for pointers with two meanings. If we try to use these type of comments in expressions it may create confusion. Therefore C is space significant while EVE do not need a space separator between operators and operand.
+The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. In addition `*` is used also for pointers with two meanings. Therefore C is space significant while ΞVΞ do not need a space separators.
 
 ### Not like Java
-* Java is pure object oriented language. While EVE is a hybrid language. So EVE enable developers to think freely and decide when to declare a class and when to use functions and methods or rogue statements. 
-* In Java a simple comparison between two strings using "==" is not possible. In EVE "=" is performing a value comparison while "≡" is performing a shallow comparison. This give greater user control over reference comparisons.
-* In Java you can have one single public class in a file. This restriction is lifted from EVE, you can have as many public classes as you wish declared in a single larger module.
-* In Java you must use "New" keyword to define a new object. We use overloaded ":=" operator that can create an object using a constructor as a function call. EVE do not have operator "New".
+* Java is pure object oriented language, while ΞVΞ is a hybrid language. ΞVΞ enable developers to think freely and decide when to declare a class and when to use functions or methods. 
+* In Java comparison between two strings using "==" is shallow. In EVE "=" is performing deep value comparison while "≡" is performing a shallow comparison. This give you great control over reference comparisons.
+* In Java you can have one single public class in a file. This restriction is lifted in ΞVΞ, you can have as many public classes as you wish in a single module.
+* In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can create an object using a constructor call. EVE do not use operator "New".
 
 **Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
