@@ -26,7 +26,7 @@ import
 ----------------------------------------------------------
 function add(Integer: p1, p2) => Integer
   result := p1+p2
-over
+finish
 
 ----------------------------------------------------------
 method main(Integer: param1, param2)
@@ -34,7 +34,7 @@ method main(Integer: param1, param2)
   print("param1:#n, param2:#n" <+ (param1,param2))
   v_var := add(param1, param2)
   print("result:",v_var)
-over
+finish
 ```
 
 ## Syntax Highlights
