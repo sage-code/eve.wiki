@@ -19,26 +19,26 @@ We have make an effort to avoid issues found in other languages like PHP and C++
 Some design principles we have used for EVE.
 
 * EVE is modular. We separate concerns in modules;
-* EVE is not regular nor classic but pragmatic;
-* EVE is not designed to be versatile and compatible;
+* EVE designed to be versatile and compatible;
 * EVE implements only features that you need;
+* EVE is pragmatic easy to learn and productive;
 
 # Program Example
 
 ```
-----------------------------------------------------------
--- This is a simple program example is written in EVE
-----------------------------------------------------------
+*********************************************************
+**   This is a simple program example written in EVE
+*********************************************************
 import
-  from console use print;
+  from console use print
   
-----------------------------------------------------------
+*********************************************************
 function: add(Integer: p1, p2) => Integer
 proceed
   result := p1+p2
 return
 
-----------------------------------------------------------
+*********************************************************
 method: main(Integer: param1, param2)
   Integer v_var; -- local variable
 proceed
@@ -59,20 +59,19 @@ return
 * Use ":" to declare Type of variables before using them
 * Use ":=" to assign values to new variables
 
-
 ## Not like C++ 
 We have chosen to use as little as possible from curly bracket languages like C++ and PHP. We consider C symbols and operators inadequate. C++ has 2 or 3 meanings for some symbols depending on the context. This can generate confusion. 
 
-The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. In addition `*` is used also for pointers with two meanings. Therefore C is space significant while ΞVΞ do not need a space separators.
+The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. In addition `*` is used also for pointers with two meanings. Therefore C is space significant while ΞVΞ do not need space separator.
 
 ### Not like Java
 * Java is pure object oriented language, while ΞVΞ is a hybrid language. ΞVΞ enable developers to think freely and decide when to declare a class and when to use functions or methods. 
-* In Java comparison between two strings using "==" is shallow. In EVE "=" is performing deep value comparison while "≡" is performing a shallow comparison. This give you great control over reference comparisons.
+* In Java comparison between two strings using "==" is shallow. In EVE "=" is performing deep value comparison while "==" is performing a shallow comparison. This give you great control over reference comparisons.
 * In Java you can have one single public class in a file. This restriction is lifted in ΞVΞ, you can have as many public classes as you wish in a single module.
 * In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can create an object using a constructor call. EVE do not use operator "New".
 
 ## Coding rules
-Design aspect of the code is very important:
+Design aspect of EVE code is very important:
 
 1. Divide a complex problem into modules and methods;
 1. Type declaration is mandatory even if is only partial; 
