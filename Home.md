@@ -1,6 +1,6 @@
 ## ΞVΞ Language
 
-ΞVΞ stands for "Extract Verify Export". It is a 4ᵗʰ generation domain specific language. ΞVΞ is a hosted language designed for efficient back-end services, test automation, pipelines and data transformation scripts.  
+ΞVΞ stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation domain specific language. ΞVΞ is a hosted language designed for efficient back-end services, test automation, pipelines and data transformation scripts for cloud computing.  
 
 ## Quality goals
 
@@ -75,14 +75,14 @@ The worst notation is for comments: /* ... */  Both these symbols are also mathe
 Design aspect of the code is very important:
 
 1. Divide a complex problem into modules and methods;
-1. Short lines of code are better than long lines of code;
-1. Do not stay astray from left side of the screen;
-1. Group your global variables in records or ordinal enumerations;
-1. It is better to define constants than to use magic literals;
 1. Type declaration is mandatory even if is only partial; 
+1. Whenever you can create local variables and avoid global;
+1. Group your global variables in records or enumerations;
+1. It is better to define constants than to use magic literals;
 1. When you create identifiers think of them like extensions of the language;
+1. Use better algorithms to improve efficiency not concurrency;
+1. Use explicit loops and stacks not recursive functions;
+1. Do not be afraid of long processes. Use trial blocks for this;
 1. Do not create functionality that is not required or unnecessary;
-1. Favor better algorithms to improve efficiency over concurrency;
-1. Favor explicit loop and stack over recursive functions or methods;
 
 **Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
