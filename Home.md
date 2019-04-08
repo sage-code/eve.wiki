@@ -59,13 +59,14 @@ The worst notation is for comments: /* ... */  Both these symbols are also mathe
 * In Java you can have one single public class in a file. This restriction is lifted in ΞVΞ, you can have as many public classes as you wish in a single module.
 * In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can create an object using a constructor call. EVE do not use operator "New".
 
-## EVE Design
+## Design principles
 
 Some design principles we have used for EVE.
 
 * EVE is modular. We separate concerns in modules;
 * EVE have implemented only features that you need;
 * EVE is not designed to be pure and holy but pragmatic;
+* EVE is not designed for performance but for versatility;
 
 ## Code design
 Design aspect of the code is very important:
