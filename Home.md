@@ -14,6 +14,15 @@ EVE is engineered for high quality enterprise business applications:
 
 We have make an effort to avoid issues found in other languages like PHP and C++. 
 
+## Design principles
+
+Some design principles we have used for EVE.
+
+* EVE is modular. We separate concerns in modules;
+* EVE is not regular nor classic but pragmatic;
+* EVE is not designed to be versatile and compatible;
+* EVE implements only features that you need;
+
 # Program Example
 
 ```
@@ -24,29 +33,32 @@ import
   from console use print;
   
 ----------------------------------------------------------
-function add(Integer: p1, p2) => Integer
+function: add(Integer: p1, p2) => Integer
+proceed
   result := p1+p2
-finish
+return
 
 ----------------------------------------------------------
-method main(Integer: param1, param2)
+method: main(Integer: param1, param2)
   Integer v_var; -- local variable
+proceed
   print("param1:#n, param2:#n" <+ (param1,param2))
   v_var := add(param1, param2)
   print("result:",v_var)
-finish
+return
 ```
 
 ## Syntax Highlights
-* Keywords are using lowercase letters;
+* EVE language is case sensitive
+* Keywords are using lowercase letters
+* Data types start with one capital letter
 * Statements are terminated at end of line
 * Variable type is specified before identifier
-* The function result type is defined using =>;
-* Use "--" to prefix a single line comment. 
-* use ":" to declare Type of variables before using them;
-* use ":=" to assign values to new variables;
-* modules are organized in regions;
-* All basic type names and classes start with uppercase;
+* The function result type is defined using =>
+* Use "**" to prefix a single line comment. 
+* Use ":" to declare Type of variables before using them
+* Use ":=" to assign values to new variables
+
 
 ## Not like C++ 
 We have chosen to use as little as possible from curly bracket languages like C++ and PHP. We consider C symbols and operators inadequate. C++ has 2 or 3 meanings for some symbols depending on the context. This can generate confusion. 
@@ -59,16 +71,7 @@ The worst notation is for comments: /* ... */  Both these symbols are also mathe
 * In Java you can have one single public class in a file. This restriction is lifted in ΞVΞ, you can have as many public classes as you wish in a single module.
 * In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can create an object using a constructor call. EVE do not use operator "New".
 
-## Design principles
-
-Some design principles we have used for EVE.
-
-* EVE is modular. We separate concerns in modules;
-* EVE have implemented only features that you need;
-* EVE is not designed to be pure and holy but pragmatic;
-* EVE is not designed for performance but for versatility;
-
-## Code design
+## Coding rules
 Design aspect of the code is very important:
 
 1. Divide a complex problem into modules and methods;
