@@ -59,29 +59,26 @@ The worst notation is for comments: /* ... */  Both these symbols are also mathe
 * In Java you can have one single public class in a file. This restriction is lifted in ΞVΞ, you can have as many public classes as you wish in a single module.
 * In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can create an object using a constructor call. EVE do not use operator "New".
 
-## Bee Design
+## EVE Design
 
 Some design principles we have used for EVE.
 
-* Modular: A system is an aggregation of multiple source files. The modules collaborate and communicate using messages.
-* KIS (Keep It Simple): Just design the features that you need. Architectures that are more complex than necessary will result in sub-optimal systems.
-*  Holistic. A good system must define terminology and principles for definition of components and relations between them.
-*  Brilliant. A system architecture may be elegant, but architects must not be blinded by the beauty of creation, and always review features with a pragmatic and detail-oriented eye.
+* EVE is modular. We separate concerns in modules;
+* EVE have implemented only features that you need;
+* EVE is not designed to be pure and holy but pragmatic;
 
 ## Code design
-Aspect of the code is very important. For this we advice using some principles as follows:
+Design aspect of the code is very important:
 
-1. If the code is difficult to read it is wrong; 
 1. Divide a complex problem into modules and methods;
 1. Short lines of code are better than long lines of code;
 1. Do not stay astray from left side of the screen;
 1. Group your global variables in records or ordinal enumerations;
 1. It is better to define constants than to use magic literals;
-1. Favor explicit declarations. Type declaration is mandatory; 
-1. Favor explicit loop and stack over recursive functions or methods;
-1. Avoid unnecessary data movement by using explicit references;
-1. When you name a method or class think of it like an extension of the language;
+1. Type declaration is mandatory even if is only partial; 
+1. When you create identifiers think of them like extensions of the language;
 1. Do not create functionality that is not required or unnecessary;
 1. Favor better algorithms to improve efficiency over concurrency;
+1. Favor explicit loop and stack over recursive functions or methods;
 
 **Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
