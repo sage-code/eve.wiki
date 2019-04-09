@@ -12,7 +12,7 @@ EVE is engineered for high quality enterprise business applications:
 | 2 | maintainable  | refactoring friendly, easy to debug using a simple text editor
 | 3 | versatile     | multi-paradigm, with familiar design and structures 
 
-We have make an effort to avoid issues found in other languages like PHP and C++. 
+I have done a significant effort to avoid issues found in other languages like PHP and C++. 
 
 ## Design principles
 
