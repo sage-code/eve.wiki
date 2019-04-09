@@ -50,25 +50,21 @@ return
 
 ## Syntax Highlights
 * EVE language is case sensitive
+* Use "**" to prefix a single line comment 
 * Keywords are using lowercase letters
 * Data types start with one capital letter
-* Statements are terminated at end of line
+* End of statement is end of line not ";" 
 * Variable type is specified before identifier
-* The function result type is defined using =>
-* Use "**" to prefix a single line comment. 
-* Use ":" to declare Type of variables before using them
+* Use ":" to declare identifier category
 * Use ":=" to assign values to new variables
+* The function result type is defined using =>
 
-## Not like C++ 
-We have chosen to use as little as possible from curly bracket languages like C++ and PHP. We consider C symbols and operators inadequate. C++ has 2 or 3 meanings for some symbols depending on the context. This can generate confusion. 
-
-The worst notation is for comments: /* ... */  Both these symbols are also mathematical operators. In addition `*` is used also for pointers with two meanings. Therefore C is space significant while ΞVΞ do not need space separator.
-
-### Not like Java
-* Java is pure object oriented language, while ΞVΞ is a hybrid language. ΞVΞ enable developers to think freely and decide when to declare a class and when to use functions or methods. 
-* In Java comparison between two strings using "==" is shallow. In EVE "=" is performing deep value comparison while "==" is performing a shallow comparison. This give you great control over reference comparisons.
-* In Java you can have one single public class in a file. This restriction is lifted in ΞVΞ, you can have as many public classes as you wish in a single module.
-* In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can create an object using a constructor call. EVE do not use operator "New".
+### Compared to Java
+* Java is pure object oriented language, while EVE is multi-paradigm. Developers can decide when is the case to declare a class and when to use: functions or methods. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
+* In Java comparison between two string using "==" is shallow, like in EVE but there is no deep comparison operator. In EVE simple equal "=" is performing deep value comparison. 
+* In Java operator "=" is used for assign statement while in EVE we use ":=". There is a fundamental difference how this operator works: It transfer a deep copy for an object. In Java there is no "copy" operator. Assignments are "by value" or "by reference" depending on the value type. This is confusing.
+* In Java you can have one single public class in a file. We believe this is an arbitrary restriction, so this restriction is lifted in ΞVΞ, you can have as many public classes as you want in a single module.
+* In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can initialize an object using a constructor call or can clone an existing object. EVE do not use operator "New".
 
 ## Coding rules
 Design aspect of EVE code is very important:
