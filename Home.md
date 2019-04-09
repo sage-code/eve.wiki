@@ -58,6 +58,7 @@ return
 * Use ":" to declare identifier category
 * Use ":=" to assign values to new variables
 * The function result type is defined using =>
+* One method or function is ending with "return"
 
 ### Compared to Java
 * Java is pure object oriented language, while EVE is multi-paradigm. Developers can decide when is the case to declare a class and when to use: functions or methods. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
