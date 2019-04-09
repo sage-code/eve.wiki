@@ -34,14 +34,14 @@ import
   
 *********************************************************
 function: add(Integer: p1, p2) => Integer
-proceed
+process
   result := p1+p2
 return
 
 *********************************************************
 method: main(Integer: param1, param2)
   Integer v_var; -- local variable
-proceed
+process
   print("param1:#n, param2:#n" <+ (param1,param2))
   v_var := add(param1, param2)
   print("result:",v_var)
