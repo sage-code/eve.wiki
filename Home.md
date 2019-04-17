@@ -1,6 +1,6 @@
 ## ΞVΞ Language
 
-ΞVΞ stands for "Extensible Virtual Environment". It is a 4ᵗʰ generation domain specific language. ΞVΞ is a hosted language designed for efficient back-end services, test automation, pipelines and data transformation scripts for cloud computing.  
+ΞVΞ stands for "Extensible Virtual Environment". ΞVΞ is a hosting a scripting language designed for efficient back-end services, test automation, pipelines and data transformation scripts and cloud computing.  
 
 ## Quality goals
 
@@ -34,7 +34,7 @@ import
 function: add(Integer: p1, p2) => Integer
 process
   result := p1+p2
-return
+return;
 
 *********************************************************
 method: main(Integer: param1, param2)
@@ -43,20 +43,22 @@ process
   print("param1:#n, param2:#n" <+ (param1,param2))
   v_var := add(param1, param2)
   print("result:",v_var)
-return
+return.
 ```
 
 ## Syntax Highlights
-* EVE language is case sensitive
-* Use "**" to prefix a single line comment 
+* EVE syntax is case sensitive
 * Keywords are using lowercase letters
 * Data types start with one capital letter
-* End of statement is end of line not ";" 
 * Variable type is specified before identifier
+* End of statement ";" is seldom used
+* Use "**" to prefix a single line comment 
 * Use ":" to declare identifier category
 * Use ":=" to assign values to new variables
 * The function result type is defined using =>
-* One method or function is ending with "return"
+* One method or function is ending with "return;"
+* One block of code is ending with keyword: "ready;"
+* Last method or function in a module is ending with "."
 
 ### Compared to Java
 * Java is pure object oriented language, while EVE is multi-paradigm. Developers can decide when is the case to declare a class and when to use: functions or methods. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
@@ -66,17 +68,15 @@ return
 * In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can initialize an object using a constructor call or can clone an existing object. EVE do not use operator "New".
 
 ## Coding rules
-Design aspect of EVE code is very important:
+Design aspect of EVE code:
 
-1. Divide a complex problem into modules and methods;
-1. Type declaration is mandatory even if is only partial; 
+1. Divide a complex problem into modules;
+1. Type declarations are mandatory even if is only partial; 
 1. Whenever you can create local variables and avoid global;
-1. Group your global variables in records or enumerations;
-1. It is better to define constants than to use magic literals;
 1. When you create identifiers think of them like extensions of the language;
 1. Use better algorithms to improve efficiency not concurrency;
 1. Use explicit loops and stacks not recursive functions;
-1. Do not be afraid of long processes. Use trial blocks for this;
-1. Do not create functionality that is not required or unnecessary;
+1. Do not be afraid of long processes;
+1. Do not create functionality that is not required;
 
 **Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
