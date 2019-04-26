@@ -54,13 +54,13 @@ return.
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
-* End of statement ";" is mandatory
-* Use "**" to prefix a single line comment 
-* Use ":" to after identifier type or category
-* Use ":=" to assign values to new variables
-* The function result type is defined after symbol: =>
-* One method or function is ending with "return;" keyword
-* One block of code is ending with: "ready;" keyword
+* End of statement ";" is mandatory,
+* Use "**" to prefix a single line comment ,
+* Use ":" to after identifier type or category,
+* Use ":=" to assign values to new variables,
+* The function result type is explicit defined using return,
+* One method or function is ending with "return;" keyword,
+* One block of code is ending with: "ready;" keyword,
 * Last method or function in a module is ending with "."
 
 ### Compared to Java
