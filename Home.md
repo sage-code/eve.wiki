@@ -82,4 +82,4 @@ When you use ΞVΞ here are some basic practice rules:
 1. Do not be afraid of long processes;
 1. Do not create functionality that is not required;
 
-**Read next:** [Syntax Index](https://github.com/sage-code/eve/blob/master/manual/overview.md)  
+**Read next:** [User Manual](https://github.com/sage-code/eve/blob/master/manual/readme.md)  
