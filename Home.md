@@ -39,11 +39,11 @@ return;
 
 *********************************************************
 method: main(Integer: param1, param2)
-  Integer v_var; -- local variable
+  Integer v_var; 
 process
-  print("param1:#n, param2:#n" <+ (param1,param2))
-  v_var := add(param1, param2)
-  print("result:",v_var)
+  print("param1:#n, param2:#n" <+ (param1,param2));
+  v_var := add(param1, param2);
+  print("result:",v_var);
 return.
 ```
 
