@@ -71,13 +71,13 @@ return.
 * In Java you can declare a variable anywhere. ΞVΞ is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them. 
 
 ## Coding rules
-When you use ΞVΞ here are some basic practice rules:
+When you use ΞVΞ apply these rules:
 
 1. Divide a complex problem into small modules;
-1. Type declarations are mandatory, but can be partial; 
-1. Use local scope for native transient variables; 
-1. Use global scope for reusable data sets and constants;
-1. When you create identifiers think of them as language extension;
+1. Consider identifiers as language extensions;
+1. When you are not decided, create parameters;
+1. Use local scope for transient variables; 
+1. Use global scope for large data sets and constants;
 1. Use explicit loops and stacks not recursive functions;
 1. Do not be afraid of long processes;
 1. Do not create functionality that is not required;
