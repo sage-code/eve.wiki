@@ -20,7 +20,7 @@ Some design principles for EVE:
 * EVE is designed to be versatile and compatible;
 * EVE is modular, all modules have same structure;
 * EVE is extensible: component oriented;
-* EVE is a verbose English based language;
+* EVE is a verbose English based, ASCII language;
 
 # Program Example
 
