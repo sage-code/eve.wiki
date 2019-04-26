@@ -32,10 +32,11 @@ import
   from console use print;
   
 *********************************************************
-function: add(Integer: p1, p2) => Integer
+function: add(Integer: p1, p2)
+  Integer: result
 process
   result := p1+p2;
-return;
+return result;
 
 *********************************************************
 method: main(Integer: param1, param2)
