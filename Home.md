@@ -32,44 +32,40 @@ import
   from console use print;
   
 *********************************************************
-function: add(Integer: p1, p2)
-  Integer: result
-process
-  result := p1+p2;
-return result;
-
+function: add(Integer: p1, p2) => Integer:(p1+p2);
 *********************************************************
-method: main(Integer: param1, param2)
+method: main(Integer: param1, param2) => ()
   Integer v_var; 
 process
   print("param1:#n, param2:#n" <+ (param1,param2));
   v_var := add(param1, param2);
   print("result:",v_var);
-return.
+return;
 ```
 
 ## Syntax Highlights
-* EVE syntax is case sensitive,
-* EVE syntax is using only American ASCII symbols, 
+* EVE is case sensitive,
+* EVE is using only American ASCII symbols, 
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
 * End of statement ";" is mandatory,
-* Use "**" to prefix a single line comment ,
-* Use ":" to after identifier type or category,
+* Use "**" before a single line comment,
+* Use ":" after identifier type or category,
 * Use ":=" to assign values to new variables,
-* The function result type is explicit defined using return,
-* One method or function is ending with "return;" keyword,
+* One method is ending with "return;" keyword,
+* Functions are based on a single expression,
 * One block of code is ending with: "ready;" keyword,
-* Last method or function in a module is ending with "."
 
 ### Compared to Java
-* Java is pure object oriented language, while ΞVΞ is multi-paradigm. Developers can decide when is the case to declare a class and when to use only: functions or methods. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
+* Java is pure object oriented language, while ΞVΞ is multi-paradigm. Developers can decide when is the case to declare a class. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
 * In Java comparison between two string using "==" is shallow, like in ΞVΞ but there is no deep comparison operator. In EVE symbol equal "=" is performing deep value comparison. 
-* In Java operator "=" is used for assign statement while ΞVΞ is using ":=". There is a fundamental difference how this operator works: It transfer a deep copy of an object. In Java there is no "deep copy" operator. Assignments are "by value" or "by reference" depending on the value type.
-* In Java you can have one single public class in a file. We believe this is an arbitrary restriction, so this restriction is lifted in ΞVΞ, you can have as many public classes as you want in a single module.
-* In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can initialize an object using a constructor call or can clone an existing object. ΞVΞ do not use operator "New".
-* In Java you can declare a variable anywhere. ΞVΞ is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them. 
+* In Java operator "=" is used for assign. In ΞVΞ I'm using ":=". There is a fundamental difference how this operator works: In EVE it transfer a deep copy if the object. For reference transfer you can use "::". 
+Assignments are "by value" or "by reference" depending on the value type.
+* In Java you can have one single public class in a file. We believe this is an arbitrary restriction. In ΞVΞ, you can have as many public classes as you want in a module file.
+* In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can initialize an object using a constructor or can clone an existing object.
+* In Java you can declare a variable anywhere. ΞVΞ is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them.
+* In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have a single exception handler using keyword: _recover_. 
 
 ## Coding rules
 When you use ΞVΞ apply these rules:
