@@ -1,10 +1,8 @@
 ## ΞVΞ Language
 
-ΞVΞ stands for "Extensible Virtual Environment". It is a hosted scripting language designed for back-end services, test automation, pipelines and data transformation scripts. EVE is domain specific and interpreted: DSL
+EVE stands for "Extensible Virtual Environment". It is a hosted scripting language designed for back-end services, test automation, pipelines and data transformation scripts. EVE is domain specific and interpreted: DSL
 
 ## Quality goals
-
-EVE is engineered for high quality enterprise business applications:
 
 | # | Goal Summary  |  Details
 |---|---------------|---------------------------------------------------------------
@@ -13,8 +11,6 @@ EVE is engineered for high quality enterprise business applications:
 | 3 | versatile     | multi-paradigm, with familiar design and structures 
 
 ## Design principles
-
-Some design principles for EVE:
 
 * EVE is pragmatic easy to learn and productive;
 * EVE is designed to be versatile and compatible;
@@ -44,6 +40,7 @@ return;
 ```
 
 ## Syntax Highlights
+
 * EVE is case sensitive,
 * EVE is using only American ASCII symbols, 
 * Keywords are using lowercase letters,
@@ -57,7 +54,18 @@ return;
 * Functions are based on a single expression,
 * One block of code is ending with: "ready;" keyword,
 
-### Compared to Java
+## Coding rules
+
+1. Divide a complex problem into modules;
+1. When you are not decided, create parameters;
+1. Use local scope for transient variables; 
+1. Use global scope for large data sets and constants;
+1. Use explicit loops and stacks not recursive functions;
+1. Do not be afraid of long processes;
+1. Do not create functionality that is not required;
+
+## Compared to Java
+
 * Java is pure object oriented language, while ΞVΞ is multi-paradigm. Developers can decide when is the case to declare a class. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
 * In Java comparison between two string using "==" is shallow, like in ΞVΞ but there is no deep comparison operator. In EVE symbol equal "=" is performing deep value comparison. 
 * In Java operator "=" is used for assign. In ΞVΞ I'm using ":=". There is a fundamental difference how this operator works: In EVE it transfer a deep copy if the object. For reference transfer you can use "::". 
@@ -65,18 +73,6 @@ Assignments are "by value" or "by reference" depending on the value type.
 * In Java you can have one single public class in a file. We believe this is an arbitrary restriction. In ΞVΞ, you can have as many public classes as you want in a module file.
 * In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can initialize an object using a constructor or can clone an existing object.
 * In Java you can declare a variable anywhere. ΞVΞ is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them.
-* In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have a single exception handler using keyword: _recover_. 
-
-## Coding rules
-When you use ΞVΞ apply these rules:
-
-1. Divide a complex problem into small modules;
-1. Consider identifiers as language extensions;
-1. When you are not decided, create parameters;
-1. Use local scope for transient variables; 
-1. Use global scope for large data sets and constants;
-1. Use explicit loops and stacks not recursive functions;
-1. Do not be afraid of long processes;
-1. Do not create functionality that is not required;
+* In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have a single exception handler using keyword: _recover_.
 
 **Read next:** [User Manual](https://github.com/sage-code/eve/blob/master/manual/readme.md)  
