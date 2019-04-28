@@ -12,11 +12,11 @@ EVE stands for "Extensible Virtual Environment". It is a hosted scripting langua
 
 ## Design principles
 
-* EVE is pragmatic easy to learn and productive;
-* EVE is designed to be versatile and compatible;
-* EVE is modular, all modules have same structure;
-* EVE is extensible: component oriented;
 * EVE is a verbose English based, ASCII language;
+* EVE is a pragmatic language, designed for productivity;
+* EVE is modular. A script can be imported in other script;
+* EVE is extensible. You can create and share a script library;
+* EVE is a versatile glue language with battery included;
 
 # Program Example
 
@@ -25,18 +25,19 @@ EVE stands for "Extensible Virtual Environment". It is a hosted scripting langua
 **   This is a simple program example written in EVE
 *********************************************************
 import
-  from console use print;
+  con := $lib.console:(*);
   
 *********************************************************
-function: add(Integer: p1, p2) => Integer:(p1+p2);
+function: add(Integer: p1, p2) => Integer: (p1+p2)
 *********************************************************
+
 method: main(Integer: param1, param2) => ()
-  Integer v_var; 
+  Integer v_var 
 process
-  print("param1:#n, param2:#n" <+ (param1,param2));
-  v_var := add(param1, param2);
-  print("result:",v_var);
-return;
+  con.print("param1:#n, param2:#n" <+ (param1,param2))
+  v_var := add(param1, param2)
+  con.print("result:",v_var)
+return
 ```
 
 ## Syntax Highlights
@@ -46,17 +47,15 @@ return;
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
-* End of statement ";" is mandatory,
 * Use "**" before a single line comment,
-* Use ":" after identifier type or category,
+* Use ":" to define identifier type or category,
 * Use ":=" to assign values to new variables,
-* One method is ending with "return;" keyword,
 * Functions are based on a single expression,
-* One block of code is ending with: "ready;" keyword,
+* One method is ending with "return" keyword.
 
-## Coding rules
+## Coding strategy
 
-1. Divide a complex problem into modules;
+1. Divide a complex problem into multiple scripts;
 1. When you are not decided, create parameters;
 1. Use local scope for transient variables; 
 1. Use global scope for large data sets and constants;
