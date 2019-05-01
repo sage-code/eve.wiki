@@ -32,12 +32,12 @@ function: add(Integer: p1, p2) => Integer: (p1+p2)
 *********************************************************
 
 method: main(Integer: param1, param2) => ()
-  Integer v_var 
+  Integer: v_var;
 process
-  con.print("param1:#n, param2:#n" <+ (param1,param2))
-  v_var := add(param1, param2)
-  con.print("result:",v_var)
-return
+  con.print "param1:#n, param2:#n" <+ (param1, param2);
+  v_var := add(param1, param2);
+  con.print("result:",v_var);
+return;
 ```
 
 ## Syntax Highlights
@@ -51,6 +51,7 @@ return
 * Use ":" to define identifier type or category,
 * Use ":=" to assign values to new variables,
 * Functions are based on a single expression,
+* One statement is ending with ";"
 * One method is ending with "return" keyword.
 
 ## Coding strategy
