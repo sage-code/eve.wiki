@@ -1,6 +1,6 @@
 ## ΞVΞ Language
 
-EVE stands for "Extensible Virtual Environment". It is a hosted scripting language designed for back-end services, test automation, pipelines and data transformation scripts. EVE is domain specific and interpreted: DSL
+EVE stands for "Extensible Virtual Environment". It is a domain specific language (DSL) designed for back-end services, test automation, pipelines and data transformation.
 
 ## Quality goals
 
