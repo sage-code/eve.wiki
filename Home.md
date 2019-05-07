@@ -71,7 +71,7 @@ return;
 * In Java comparison between two string using "==" is shallow, like in EVE but there is no deep comparison operator. In EVE symbol equal "=" is performing deep value comparison. 
 * In Java operator "=" is used for assign. In EVE I'm using ":=". There is a fundamental difference how this operator works: In EVE it transfer a deep copy if the object. For reference transfer you can use "::". 
 Assignments are "by value" or "by reference" depending on the value type.
-* In Java you can have one single public class in a file. We believe this is an arbitrary restriction. In ΞVΞ, you can have as many public classes as you want in a module file.
+* In Java you can have one single public class in a file. We believe this is an arbitrary restriction. In EVE module you can have as many public classes as you want.
 * In Java you must use "New" keyword to initialize an object. EVE use ":=" operator that can initialize an object using a constructor or can clone an existing object.
 * In Java you can declare a variable anywhere. EVE is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them.
 * In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have a single exception handler using keyword: _recover_.
