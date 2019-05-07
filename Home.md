@@ -1,22 +1,23 @@
-## ΞVΞ Language
+## EVE Environment
 
-EVE stands for "Extensible Virtual Environment". It is a domain specific language (DSL) designed for back-end services, test automation, pipelines and data transformation.
+EVE is a general purpose virtual environment: EVE stands for  _Effective Virtual Environment_.
 
-## Quality goals
+## EVE Goals
 
 | # | Goal Summary  |  Details
-|---|---------------|---------------------------------------------------------------
-| 1 | comprehensive | readable, natural, easy to learn and use
-| 2 | maintainable  | refactoring friendly, easy to debug using a simple text editor
-| 3 | versatile     | multi-paradigm, with familiar design and structures 
+|---|---------------|--------------------------------------------------------------------------
+| 1 | efficient     | designed for modern computers with multi-code processors
+| 2 | productive    | enable developers create large programs, easy to refactor and maintain
+| 3 | comprehensive | use a familiar design and concepts so developers can understand it
 
-## Design principles
+## EVE Language
 
-* EVE is a verbose English based, ASCII language;
-* EVE is a pragmatic language, designed for productivity;
-* EVE is modular. A script can be imported in other script;
-* EVE is extensible. You can create and share a script library;
-* EVE is a versatile glue language with battery included;
+EVE is a programmable virtual environment using EVE language.
+
+* EVE is a verbose English based ASCII language;
+* EVE is a pragmatic, designed for productivity;
+* EVE is modular. A module can be imported in other module;
+* EVE is extensible. You can create and share a library;
 
 # Program Example
 
@@ -66,13 +67,13 @@ return;
 
 ## Compared to Java
 
-* Java is pure object oriented language, while ΞVΞ is multi-paradigm. Developers can decide when is the case to declare a class. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
-* In Java comparison between two string using "==" is shallow, like in ΞVΞ but there is no deep comparison operator. In EVE symbol equal "=" is performing deep value comparison. 
-* In Java operator "=" is used for assign. In ΞVΞ I'm using ":=". There is a fundamental difference how this operator works: In EVE it transfer a deep copy if the object. For reference transfer you can use "::". 
+* Java is pure object oriented language, while EVE is multi-paradigm. Developers can decide when is the case to declare a class. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
+* In Java comparison between two string using "==" is shallow, like in EVE but there is no deep comparison operator. In EVE symbol equal "=" is performing deep value comparison. 
+* In Java operator "=" is used for assign. In EVE I'm using ":=". There is a fundamental difference how this operator works: In EVE it transfer a deep copy if the object. For reference transfer you can use "::". 
 Assignments are "by value" or "by reference" depending on the value type.
 * In Java you can have one single public class in a file. We believe this is an arbitrary restriction. In ΞVΞ, you can have as many public classes as you want in a module file.
-* In Java you must use "New" keyword to initialize an object. ΞVΞ use ":=" operator that can initialize an object using a constructor or can clone an existing object.
-* In Java you can declare a variable anywhere. ΞVΞ is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them.
+* In Java you must use "New" keyword to initialize an object. EVE use ":=" operator that can initialize an object using a constructor or can clone an existing object.
+* In Java you can declare a variable anywhere. EVE is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them.
 * In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have a single exception handler using keyword: _recover_.
 
 **Read next:** [User Manual](https://github.com/sage-code/eve/blob/master/manual/readme.md)  
