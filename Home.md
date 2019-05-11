@@ -1,14 +1,14 @@
 ## EVE Environment
 
-EVE is a general purpose virtual environment: EVE stands for  _Effective Virtual Environment_.
+EVE is a domain specific virtual environment: EVE stands for  _Extensible Virtual Environment_.
 
 ## EVE Goals
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
-| 1 | efficient     | designed for modern computers with multi-code processors
-| 2 | productive    | enable developers create large programs, easy to refactor and maintain
-| 3 | comprehensive | use a familiar design and concepts so developers can understand it
+| 1 | versatile     | enable connection to multiple databases
+| 2 | productive    | use ASCII operators easy to type
+| 3 | comprehensive | use familiar keywords and easy to remember semantic
 
 ## EVE Language
 
@@ -17,7 +17,7 @@ EVE is a programmable virtual environment using EVE language.
 * EVE is a verbose English based ASCII language;
 * EVE is a pragmatic, designed for productivity;
 * EVE is modular. A module can be imported in other module;
-* EVE is extensible. You can create and share a library;
+* EVE is extensible. You can create reusable libraries;
 
 # Program Example
 
