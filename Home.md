@@ -1,8 +1,8 @@
-## EVE Environment
+## EVE Language
 
-EVE is a domain specific virtual environment: EVE stands for  _Extensible Virtual Environment_.
+EVE stands for: Extensible Virtual Environment.
 
-## EVE Goals
+## EVE Attributes
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
@@ -10,14 +10,12 @@ EVE is a domain specific virtual environment: EVE stands for  _Extensible Virtua
 | 2 | productive    | use ASCII operators easy to type
 | 3 | comprehensive | use familiar keywords and easy to remember semantic
 
-## EVE Language
-
-EVE is a programmable virtual environment using EVE language.
+## EVE Design
 
 * EVE is a verbose English based ASCII language;
 * EVE is a pragmatic, designed for productivity;
 * EVE is modular. A module can be imported in other module;
-* EVE is extensible. You can create reusable libraries;
+* EVE is extensible. You can create reusable modules;
 
 # Program Example
 
@@ -28,11 +26,11 @@ EVE is a programmable virtual environment using EVE language.
 import
   con := $lib.console:(*);
   
-*********************************************************
-function: add(Integer: p1, p2) => Integer: (p1+p2)
-*********************************************************
+** declare a function
+function: add(Integer: p1, p2) => Integer: (p1+p2);
 
-method main(Integer: param1, param2)
+** declare a method
+method main(Integer: param1, param2):
   Integer: v_var;
 process
   con.print "param1:#n, param2:#n" <+ (param1, param2);
@@ -45,6 +43,7 @@ return;
 
 * EVE is case sensitive,
 * EVE is using only American ASCII symbols, 
+* EVE is indentation sensitive using two spaces,
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
@@ -52,15 +51,15 @@ return;
 * Use ":" to define identifier type or category,
 * Use ":=" to assign values to new variables,
 * Functions are based on a single expression,
+* One method is ending with "return" keyword;
 * One statement is ending with ";"
-* One method is ending with "return" keyword.
 
 ## Coding strategy
 
-1. Divide a complex problem into multiple scripts;
+1. Divide a complex problem into multiple modules;
 1. When you are not decided, create parameters;
-1. Use local scope for transient variables; 
 1. Use global scope for large data sets and constants;
+1. Use local scope for faster transient variables; 
 1. Use explicit loops and stacks not recursive functions;
 1. Do not be afraid of long processes;
 1. Do not create functionality that is not required;
