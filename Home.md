@@ -1,6 +1,6 @@
 ## EVE Language
 
-EVE stands for: Extensible Virtual Environment.
+EVE stands for: Extract View Export. It is a domain specific language designed for data pipeline. It has one specific purpose: to enable fast data replication between two relational databases. It is a Turing complete language so it can be used for general programming.
 
 ## EVE Attributes
 
@@ -12,6 +12,7 @@ EVE stands for: Extensible Virtual Environment.
 
 ## EVE Design
 
+* EVE is down to Earth and pragmatic language;
 * EVE is a verbose English based ASCII language;
 * EVE is a pragmatic, designed for productivity;
 * EVE is modular. A module can be imported in other module;
