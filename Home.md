@@ -1,6 +1,6 @@
 ## EVE Language
 
-EVE stands for: Extract View Export. It is a domain specific language designed for data pipeline. It has one specific purpose: to enable fast data replication between two relational databases. It is a Turing complete language so it can be used for general programming.
+EVE stands for: Extract Verify Export. It is a domain specific language designed for back-end data services. It has one specific purpose: to enable fast data replication between two relational databases. It is a Turing complete language so it can be used for general programming.
 
 ## EVE Attributes
 
@@ -12,11 +12,9 @@ EVE stands for: Extract View Export. It is a domain specific language designed f
 
 ## EVE Design
 
-* EVE is down to Earth and pragmatic language;
-* EVE is a verbose English based ASCII language;
-* EVE is a pragmatic, designed for productivity;
-* EVE is modular. A module can be imported in other module;
-* EVE is extensible. You can create reusable modules;
+* EVE is verbose: use English based ASCII language;
+* EVE is modular: a module can be imported in other modules;
+* EVE is descriptive: it use SQL to access data from databases;
 
 # Program Example
 
@@ -44,7 +42,7 @@ return;
 
 * EVE is case sensitive,
 * EVE is using only American ASCII symbols, 
-* EVE is indentation sensitive using two spaces,
+* EVE is indented language using two spaces,
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
