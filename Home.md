@@ -1,6 +1,6 @@
 ## EVE Language
 
-EVE is a domain specific language for back-end data services. It has one specific purpose: to enable data replication between two databases. It is a Turing complete language so it can be used for general programming.
+EVE is a domain specific language for back-end services. It is a Turing complete language so it can be used for general programming. EVE is a hosted language, it can run on a virtual machine. 
 
 ## EVE Function
 
