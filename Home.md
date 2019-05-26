@@ -55,16 +55,6 @@ return;
 * One method is ending with "return" keyword;
 * One statement is ending with ";"
 
-## Coding strategy
-
-1. Divide a complex problem into multiple modules;
-1. When you are not decided, create parameters;
-1. Use global scope for large data sets and constants;
-1. Use local scope for faster transient variables; 
-1. Use explicit loops and stacks not recursive functions;
-1. Do not be afraid of long processes;
-1. Do not create functionality that is not required;
-
 ## Compared to Java
 
 * Java is pure object oriented language, while EVE is multi-paradigm. Developers can decide when is the case to declare a class. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
