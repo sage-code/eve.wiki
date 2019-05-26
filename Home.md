@@ -1,14 +1,16 @@
 ## EVE Language
 
-EVE stands for: Extract Verify Export. It is a domain specific language designed for back-end data services. It has one specific purpose: to enable fast data replication between two relational databases. It is a Turing complete language so it can be used for general programming.
+EVE is a domain specific language for back-end data services. It has one specific purpose: to enable data replication between two databases. It is a Turing complete language so it can be used for general programming.
 
-## EVE Attributes
+## EVE Function
+
+EVE has 3 main functions: Extract View Export.
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
-| 1 | versatile     | enable connection to multiple databases
-| 2 | productive    | use ASCII operators easy to type
-| 3 | comprehensive | use familiar keywords and easy to remember semantic
+| 1 | Extract       | Extract data from data source
+| 1 | View          | Create visual data representation
+| 2 | Export        | Export data to designated data storage
 
 ## EVE Design
 
