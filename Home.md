@@ -42,9 +42,11 @@ return;
 
 ## Syntax Highlights
 
-* EVE is case sensitive,
+EVE is case sensitive English based declarative programming language.
+
+**Attributes:**
+
 * EVE is using only American ASCII symbols, 
-* EVE is indented language using two spaces,
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
@@ -53,16 +55,18 @@ return;
 * Use ":=" to assign values to new variables,
 * Functions are based on a single expression,
 * One method is ending with "return" keyword;
+* Support nested statements indented at two spaces;
 * One statement is ending with ";"
 
 ## Compared to Java
 
-* Java is pure object oriented language, while EVE is multi-paradigm. Developers can decide when is the case to declare a class. We believe Java is too restrictive and therefore the learning curve for Java is very steep in comparison to EVE.
-* In Java comparison between two string using "==" is shallow, like in EVE but there is no deep comparison operator. In EVE symbol equal "=" is performing deep value comparison. 
-* In Java operator "=" is used for assign. In EVE I'm using ":=". Operator "=" is a relation operator and it create a Logical response: True or False. It can not be used for assignment.
-* In Java you can have one single public class in a file. We believe this is an arbitrary restriction. In EVE module you can have as many public classes as you want.
-* In Java you must use "New" keyword to initialize an object. EVE use ":=" operator that can initialize an object using a constructor or can clone reference to an existing object.
+* EVE is a pragmatic multi-paradigm language. You can use objects, statements, methods and functions to create a full application. Only expert developers need to create new class. Java is pure object oriented, therefore the learning curve for Java is very steep.
+* In EVE symbol equal "=" is performing a deep value comparison while "==" perform a shallow comparison. In Java there is no deep comparison operator, only shallow comparison "==". 
+* In EVE I'm using ":=" to assign "by value". Operator "=" is a relation operator and it create a Logical response: True or False. It can not be used for assignment.
+* In EVE I'm using ":+" to assign "by copy". In Java this operation is called "deep copy" and it require call of method "clone()" that is harder to remember. I think an operator is better choice for this purpose.
+* In Java you must use "New" keyword to initialize an object. Most beginners forget to use this keyword. EVE use ":=" operator that can initialize new reference or reset a reference.
+* In Java you can have one single public class in a file. We believe this is an arbitrary restriction. One EVE module can have as many public classes as you want.
 * In Java you can declare a variable anywhere. EVE is more organized, you can declare variables only in declaration regions. However, you can define a local context to define variables only when you need them.
-* In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have a single exception handler using keyword: _recover_.
+* In Java you can use _"try"_ block to handle exceptions. EVE do not have exception block. Any method can have an exception handling region using keyword: _recover_.
 
 **Read next:** [User Manual](https://github.com/sage-code/eve/blob/master/manual/readme.md)  
