@@ -1,6 +1,6 @@
 ## EVE Machine
 
-EVE is a virtual machine with a domain specific language. It has Turing complete scripting language so it can be used for general programming. EVE is a hosted environment, it has ready made scripts and data structures prepared to assist business processes. 
+EVE is a virtual machine with a domain specific language. It can be used for test automation and data transformation jobs. It has ready made scripts and data structures prepared to assist business processes. It can be used to generate new software specific to databases. 
 
 ## EVE Function
 
@@ -10,7 +10,7 @@ EVE has 3 main functions: Extract Virtual Environment.
 |---|---------------|--------------------------------------------------------------------------
 | 1 | Extract       | Extract data from data source that can be a database
 | 1 | Virtual       | Create in memory data model and business rules
-| 2 | Environment   | Include database stored procedures and intelligent data structures
+| 2 | Environment   | Include stored procedures and intelligent data structures
 
 ## EVE Scripting
 EVE is programmable using a scripting language.
