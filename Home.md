@@ -1,4 +1,4 @@
-## EVE Language
+## EVE Machine
 
 EVE is a virtual machine with a domain specific language. It has Turing complete scripting language so it can be used for general programming. EVE is a hosted environment, it has ready made scripts and data structures prepared to assist business processes. 
 
