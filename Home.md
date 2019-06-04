@@ -1,6 +1,6 @@
 ## EVE Language
 
-EVE is a domain specific language, for back-end services. It is Turing complete language so it can be used for general programming. EVE is a hosted language, it can run on a virtual machine. 
+EVE is a virtual machine with a domain specific language. It has Turing complete scripting language so it can be used for general programming. EVE is a hosted environment, it has ready made scripts and data structures prepared to assist business processes. 
 
 ## EVE Function
 
