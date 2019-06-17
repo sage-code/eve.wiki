@@ -4,7 +4,7 @@ EVE is a virtual machine with a domain specific language. It can be used for tes
 
 ## EVE Function
 
-EVE has 3 main functions: Extract Virtual Environment.
+EVE has 3 main functions: Extraction Virtual Environment.
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
