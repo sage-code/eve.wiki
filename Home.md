@@ -8,7 +8,7 @@ EVE has 3 main functions: Extraction Virtual Environment.
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
-| 1 | Extract       | Extract data from data source that can be a database
+| 1 | Extraction    | Extract data from data source that can be a database
 | 1 | Virtual       | Create in memory data model and business rules
 | 2 | Environment   | Include stored procedures and intelligent data structures
 
