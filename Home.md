@@ -1,6 +1,6 @@
 ## EVE Machine
 
-EVE is a virtual machine with a domain specific language. It can be used for test automation and data transformation jobs. It has ready made scripts and data structures prepared to assist business processes. It can be used to generate software specific to databases. 
+EVE is a virtual machine with a domain specific language. It can be used for test automation and data transformation jobs. It has ready made scripts and data structures prepared to assist business processes. Eve language looks like Java but works more like PL/SQL. 
 
 ## EVE Function
 
