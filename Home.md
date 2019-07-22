@@ -1,6 +1,6 @@
 ## EVE Machine
 
-EVE is a virtual machine with a domain specific language. It can be used for test automation and data transformation jobs. It has ready made scripts and data structures prepared to assist business processes. Eve language looks like Java but works more like PL/SQL. 
+EVE is a virtual environment for a domain specific language. This language can be used for test automation and data transformation jobs. Eve language looks like Java, it is Object Oriented with embedded SQL and garbage collector. 
 
 ## EVE Function
 
@@ -8,9 +8,9 @@ EVE stands for: Extraction Virtual Environment.
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
-| 1 | Extraction    | Extract data from data source that can be a database
-| 1 | Virtual       | Create in memory data model and business rules
-| 2 | Environment   | Include stored procedures and intelligent data structures
+| 1 | Extraction    | Compatible with multiple database engines
+| 2 | Virtual       | Implemented as virtual machine
+| 3 | Environment   | Enable business rules and programming
 
 ## EVE Scripting
 EVE is programmable using a scripting language.
