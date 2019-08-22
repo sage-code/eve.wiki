@@ -9,7 +9,7 @@ EVE stands for: Effective Verification Environment.
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
 | 1 | Effective     | Enable usage of SQL for multiple database engines
-| 2 | Verification  | Specialized in data validation and verification
+| 2 | Validation    | Specialized in data validation and verification
 | 3 | Environment   | Enable programming using EVE language
 
 ## EVE Scripting
