@@ -1,6 +1,6 @@
 ## EVE Machine
 
-EVE is a declarative scripting language for test automation. It is inspired from Ada and Python. 
+EVE is a declarative scripting language for test automation. It is inspired from Ada, Java and Python. 
 
 ## EVE Functions
 
