@@ -22,9 +22,9 @@ EVE is has a scripting language used to create server side back-end services.
 # Program Example
 
 ```
-*********************************************************
-**   This is a simple program example written in EVE
-*********************************************************
++--------------------------------------------------------
+|   This is a simple program example written in EVE     |
++-------------------------------------------------------+
 import
   con := $lib.console:(*); ! external library
   
