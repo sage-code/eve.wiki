@@ -26,14 +26,14 @@ EVE is has a scripting language used to create server side back-end services.
 |   This is a simple program example written in EVE     |
 +-------------------------------------------------------+
 import
-  con := $lib.console:(*); ! external library
+  con := $lib.console:(*); // external library
   
 ** declare a function
 function: add(Integer: p1, p2) => Integer: (p1+p2);
 
 ** declare a method
 method main(Integer: param1, param2):
-  Integer: v_var; ! local variable
+  Integer: v_var; // local variable
 process
   con.print ("param1:#n, param2:#n" ? (param1, param2));
   v_var := add(param1, param2);
