@@ -1,25 +1,24 @@
 ## EVE Machine
 
-EVE is a virtual machine for test automation. 
+EVE is a virtual machine for test automation and data transformation. 
 
 ## EVE Functions
 
-EVE stands for: Effective Verification Environment.
+EVE stands for: Extract Validate Export:
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
-| 1 | Effective     | Enable usage of multiple database engines
-| 2 | Validation    | Specialized in data validation and verification
-| 3 | Environment   | Can host and execute applications created with EVE language
+| 1 | Extract       | Enable data extraction from multiple database engines
+| 2 | Validation    | Enable automatic data verification and validation 
+| 3 | Export        | Can create external files in different data formats
 
-## Eve scripts
-Eve is a scripting language designed for easy interaction with relational databases.
+## Eve script
+Eve is an aspect oriented scripting language.
 
-* EVE is inspired from Ada, Java and Python, 
-* EVE scripts have extension *.eve,
-* EVE is modular: one script can import other scripts,
-* EVE is a descriptive language with object oriented capabilities,
-* EVE is specialized in data manipulation using SQL.
+* Eve scripts have extension *.eve, 
+* Eve scripts represents one aspect of a problem,
+* Eve is a descriptive language,
+* Eve is specialized in data manipulation using SQL.
 
 # Program Example
 
@@ -27,6 +26,8 @@ Eve is a scripting language designed for easy interaction with relational databa
 +--------------------------------------------------------
 |   This is a simple program example written in EVE     |
 +-------------------------------------------------------+
+driver main.eve
+
 import
   con := $lib.console:(*); // external library
   
@@ -47,7 +48,7 @@ return;
 **Syntax Attributes**
 In previous example you can observe following attributes:
 
-* EVE is using American ASCII symbols, 
+* Eve is using American ASCII symbols, 
 * Keywords are using lowercase letters,
 * Data types start with one capital letter,
 * Variable type is specified before identifier,
