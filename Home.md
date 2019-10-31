@@ -1,18 +1,19 @@
-## EVE Machine
+## ΞVΞ  Machine
 
-EVE is a virtual machine for test automation and data transformation. 
+ΞVΞ is a virtual machine for test automation and data transformation. 
 
-## EVE Functions
+## ΞVΞ Functions
 
-EVE stands for: Extract Validate Export:
+ΞVΞ stands for: Extract Virtual Machine:
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
-| 1 | Extract       | Enable data extraction from multiple database engines
-| 2 | Validation    | Enable automatic data verification and validation 
+| 1 | Extract       | Enable data extraction from multiple databases
+| 2 | Validate      | Enable automatic data verification and validation 
 | 3 | Export        | Can create external files in different data formats
 
-## Eve script
+## ΞVΞ script
+
 Eve is an aspect oriented scripting language.
 
 * Eve scripts have extension *.eve, 
