@@ -1,10 +1,10 @@
-## ΞVΞ  Machine
+## ΞVΞ Language
 
 ΞVΞ is a virtual machine for test automation and data transformation. 
 
 ## ΞVΞ Functions
 
-ΞVΞ stands for: Extract Virtual Machine:
+ΞVΞ stands for: Extract Validate Export:
 
 | # | Goal Summary  |  Details
 |---|---------------|--------------------------------------------------------------------------
